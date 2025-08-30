@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sribhavani S - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#conference">Conference</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#sports">Sports</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1>Welcome to My Portfolio</h1>
+    <p>This is the personal portfolio of Sribhavani S.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Sribhavani S, a passionate individual with a love for learning and growing. I specialize in web development and have a keen interest in UI/UX design.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>html</li>
+      <li>python</li>
+      <li>office automation</li>
+      <li>c++</li>
+      <li>pst</li>
+    </ul>
+  </section>
+
+  <section id="conference">
+    <h2>conference</h2>
+    <p>I have attended several tech conferences including:</p>
+    <ul>
+      <li>nation level quiz competition 2025</li>
+      <li>nation level tamil conference 2025</li>
+    </ul>
+  </section>
+
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+      <li>web development fundamental</li>
+      <li>cloud computing fundamental</li>
+      <li>web development basics </li>
+    </ul>
+  </section>
+
+  <section id="sports">
+    <h2>Sports</h2>
+    <p>I am also passionate about sports, and I actively participate in:</p>
+    <ul>
+      <li>distric level Badminton</li>
+      <li>distric level football</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>You can reach me at <a href="mailto:sribhavani@example.com">sribhavani@example.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sribhavani S. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
